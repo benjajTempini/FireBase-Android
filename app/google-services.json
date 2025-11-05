@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "608531594075",
+    "project_id": "proyecto-firebase-iot-c2103",
+    "storage_bucket": "proyecto-firebase-iot-c2103.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608531594075:android:95cabe50a6ffd6266af87e",
+        "android_client_info": {
+          "package_name": "com.example.firebase_android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt33dvhqTh2MoADCjuwgYAEoick8wPJCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608531594075:android:6e7bb767c55de5936af87e",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_firebase_iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt33dvhqTh2MoADCjuwgYAEoick8wPJCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
